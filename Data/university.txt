@@ -1,0 +1,11 @@
+Our university offers Computer Science, Information Technology,
+Mechanical Engineering and Electronics Engineering.
+
+Computer Science students study Python, Java, Database Management,
+Artificial Intelligence, Machine Learning and Software Engineering.
+
+Students can apply for admission through the university admission portal.
+
+The university library is open from 8 AM to 8 PM.
+
+Semester examination schedules are published on the university portal.
